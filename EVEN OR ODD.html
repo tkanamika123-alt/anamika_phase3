@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Even Odd Checker</title>
+</head>
+<body>
+
+<h2>Even / Odd Checker</h2>
+
+<input type="number" id="num" placeholder="Enter number">
+<button onclick="check()">Check</button>
+
+<p id="result"></p>
+
+<script>
+function check() {
+    let num = document.getElementById("num").value;
+    
+    if (num % 2 === 0) {
+        document.getElementById("result").textContent = "Even";
+    } else {
+        document.getElementById("result").textContent = "Odd";
+    }
+}
+</script>
+
+</body>
+</html>

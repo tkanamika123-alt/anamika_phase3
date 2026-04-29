@@ -1,0 +1,26 @@
+<html>
+<body>
+
+<input type="text" id="itemInput" placeholder="Enter item">
+<button onclick="addItem()">Add</button>
+
+<ul id="list"></ul>
+
+<script>
+function addItem() {
+    let input = document.getElementById("itemInput");
+    let value = document.value;
+
+    if (value === "") return;
+
+    let li = document.creaateElement("li");
+    li.textContent = value;
+
+    document.getElementById("list").appendChild(li);
+
+    input.value = "";
+}
+</script>
+
+</body>
+</html>

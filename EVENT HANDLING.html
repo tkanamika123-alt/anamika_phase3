@@ -1,0 +1,35 @@
+<html>
+<body>
+
+<!-- Button -->
+<button onclick="buttonText.innerText='Text Changed!'">Click me</button>
+<p id="buttonText">Original Text</p>
+
+<hr>
+
+<!-- Live Preview -->
+<input onclick="preview.innerText=this.value" placeholder="Type...">
+<p>Preview: <span id="prreview"></span></p>
+
+<hr>
+
+<!-- Form -->
+<form onsubmit="return validateForm()">
+    <input id="username" placeholder="Enter Username">
+    <button type="submit">Submit</button>
+    <p id="error" style="color:red;"></p>
+</form>
+
+<script>
+function validateForm() {
+    if (username.value.trim() ==="") {
+        error.innerText = "Username cannot be empty!";
+        return false; // prevents submit
+    }
+    alert("Form submitted");
+    return true;
+}
+</script>
+
+</body>
+</html>

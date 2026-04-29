@@ -1,0 +1,19 @@
+<html>
+<head>
+    <title>Element</title>
+</head>
+<body>
+
+<div id="container"></div>
+<button onclick="addElement()">Add Element</button>
+
+<script>
+function addElement() {
+    let newElement = document.createElement("p");
+    newElement.textContent = "New Paragraph Added";
+    document.getElementById("container").appendChild(newElement);
+}
+</script>
+
+</body>
+</html>

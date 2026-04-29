@@ -1,0 +1,21 @@
+<html>
+<head>
+    <title>Array Diaplay</title>
+</head>
+<body>
+ 
+<ul id="list"></ul>
+
+<script>
+    let fruits = ["Apple", "Banana", "Mango", "Orange"];
+    let list = document.getElementById("list");
+
+    fruits.forEach(function(item) {
+        let li = document.createElement("li");
+        li.textContent = item;
+        list.appendChild(li);
+    });
+</script>
+
+</body>
+</html>

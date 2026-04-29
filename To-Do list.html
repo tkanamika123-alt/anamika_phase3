@@ -1,0 +1,40 @@
+<html>
+<body>
+
+<input type="text" id="taskInput" placeholder="New task">
+<button onclick="addTask()">Add Task</button> 
+
+<ul id="todoList"></ul>
+
+<script>
+function addTask() {
+    let input = document.getElementById("taskInput");
+    let taskText = input.value;
+
+    if (taskText === "") return;
+
+    let li = document.createElement("li");
+
+    li.textContent = taskText;
+
+    // Mark complete
+    li.onclick = function() {
+        li.style.textDecoration = "line-through";
+    };
+
+    // Delete button
+    let delBtn = document.createDocument("button");
+    delBtn.textContent = "Delete";
+    delBtn.onclick = function() {
+        li.remove();
+    };
+
+    li.appendChild(delBtn);
+    document.getElementById("todolist").appendChild(li);
+
+    input.value = "";
+}
+</script>
+
+</body>
+</html>
